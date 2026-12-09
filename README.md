@@ -34,3 +34,5 @@ Token counts are my estimates from prompt length. Running `python workflow.py cl
 - No ground-truth labels, so accuracy is unmeasured.
 - The policy has no rule for login or course-access replies, so those drafts only ask for details (registered number, UPI transaction ID) and promise nothing.
 - Draft replies were checked for the 60-word limit in code. No emojis and Hinglish matching were checked by reading.
+
+https://docs.google.com/spreadsheets/d/1L8otHLSkxpVuEKz4pLCVr4giqlXN2X--1IFT5h5myoE/edit?gid=0#gid=0
