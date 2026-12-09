@@ -15,9 +15,6 @@ Import `output.csv` into Google Sheets and set sharing to "anyone with the link 
 - 10 messages are picked in code (one per intent, then extras from the biggest intents). Replies are generated with the full policy text and checked for under 60 words.
 - Real token counts from each API call are logged and used for the cost.
 
-## Cost per 1,000 messages (estimate, not measured)
-Model: claude-haiku-5-5, priced at $0.10 per 1M input tokens and $0.50 per 1M output tokens for prompts under 100K tokens (Anthropic's Haiku 5.5 pricing page, checked 9 Dec 2026).
-
 Classification (batches of 20, so 50 API calls per 1,000 messages):
 - Input: 50 calls x (about 550 prompt tokens + 20 messages x about 40 tokens) = about 67,500 tokens -> $0.0068
 - Output: 1,000 x about 22 tokens (one id + intent in JSON) = about 22,000 tokens -> $0.0110
